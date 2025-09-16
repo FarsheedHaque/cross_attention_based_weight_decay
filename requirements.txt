@@ -1,0 +1,19 @@
+# Core ML stack
+torch>=2.2
+transformers>=4.41
+datasets>=2.18
+peft>=0.10
+bitsandbytes>=0.43 ; platform_system != "Windows"
+safetensors>=0.4.2
+
+# Tokenization (needed for LLaMA-family tokenizers)
+sentencepiece>=0.1.99
+
+# Scientific Python
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.2
+
+# Utilities
+tqdm>=4.66
